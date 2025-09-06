@@ -1,0 +1,22 @@
+API-->application programming interface 
+api-key->>api key used to authenticate  the api
+
+
+<-------------------weather APP------------------>
+
+
+optinal chaining
+$symbol
+{}
+
+
+how to use google fonts
+all:unset is used to reset all the styles
+we can also use appearance:none
+
+
+hw->
+detectdevdetectiv
+dark mode
+
+
